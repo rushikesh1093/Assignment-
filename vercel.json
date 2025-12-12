@@ -11,10 +11,5 @@
             "src": "/(.*)",
             "dest": "main.py"
         }
-    ],
-    "env": {
-        "MONGODB_URL": "@mongodb_url",
-        "DATABASE_NAME": "@database_name",
-        "SECRET_KEY": "@secret_key"
-    }
+    ]
 }
